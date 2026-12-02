@@ -19,7 +19,7 @@
             "open_issues": 1,
             "owner": "ashishb",
             "repo": "android-security-awesome",
-            "stars": 9871,
+            "stars": 9874,
             "topics": [
               "android",
               "awesome",
@@ -43,10 +43,10 @@
             "language": "PHP",
             "license": "MIT",
             "last_commit": "2026-11-25T07:52:42Z",
-            "open_issues": 54,
+            "open_issues": 55,
             "owner": "paragonie",
             "repo": "awesome-appsec",
-            "stars": 7160,
+            "stars": 7162,
             "topics": [
               "application-security",
               "curated",
@@ -74,7 +74,7 @@
             "open_issues": 23,
             "owner": "redhuntlabs",
             "repo": "Awesome-Asset-Discovery",
-            "stars": 2914,
+            "stars": 2915,
             "topics": [
               "asset-discovery",
               "awesome-list",
@@ -102,7 +102,7 @@
             "open_issues": 34,
             "owner": "djadmin",
             "repo": "awesome-bug-bounty",
-            "stars": 6004,
+            "stars": 6005,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -123,7 +123,7 @@
             "open_issues": 0,
             "owner": "W00t3k",
             "repo": "Awesome-Cellular-Hacking",
-            "stars": 4160,
+            "stars": 4163,
             "topics": [
               "eviltwin",
               "gsm",
@@ -188,7 +188,7 @@
             "open_issues": 75,
             "owner": "apsdehal",
             "repo": "awesome-ctf",
-            "stars": 12040,
+            "stars": 12044,
             "topics": [
               "awesome",
               "ctf",
@@ -210,11 +210,11 @@
             "id": 476271445,
             "language": null,
             "license": "CC0-1.0",
-            "last_commit": "2026-10-04T08:51:36Z",
+            "last_commit": "2026-12-02T12:55:45Z",
             "open_issues": 6,
             "owner": "brootware",
             "repo": "awesome-cyber-security-university",
-            "stars": 3904,
+            "stars": 3913,
             "topics": [
               "awesome",
               "awesome-list",
@@ -247,7 +247,7 @@
             "open_issues": 0,
             "owner": "joe-shenouda",
             "repo": "awesome-cyber-skills",
-            "stars": 4828,
+            "stars": 4832,
             "topics": [
               "awesome",
               "awesome-list",
@@ -271,11 +271,11 @@
             "id": 884415779,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-10-19T12:48:56Z",
-            "open_issues": 28,
+            "last_commit": "2026-12-01T18:09:17Z",
+            "open_issues": 11,
             "owner": "bst04",
             "repo": "CyberSources",
-            "stars": 2502,
+            "stars": 2504,
             "topics": [
               "cybersecurity",
               "resources",
@@ -300,7 +300,7 @@
             "open_issues": 5,
             "owner": "infosecB",
             "repo": "awesome-detection-engineering",
-            "stars": 1407,
+            "stars": 1408,
             "topics": [
               "awesome",
               "awesome-list",
@@ -326,10 +326,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2024-05-11T17:48:07Z",
-            "open_issues": 106,
+            "open_issues": 107,
             "owner": "devsecops",
             "repo": "awesome-devsecops",
-            "stars": 5527,
+            "stars": 5528,
             "topics": [
               "devops",
               "devsecops",
@@ -385,7 +385,7 @@
             "open_issues": 4,
             "owner": "fkie-cad",
             "repo": "awesome-embedded-and-iot-security",
-            "stars": 2544,
+            "stars": 2547,
             "topics": [
               "awesome",
               "awesome-list",
@@ -440,7 +440,7 @@
             "open_issues": 72,
             "owner": "carpedm20",
             "repo": "awesome-hacking",
-            "stars": 17618,
+            "stars": 17628,
             "topics": [
               "awesome",
               "hacking"
@@ -464,7 +464,7 @@
             "open_issues": 41,
             "owner": "paralax",
             "repo": "awesome-honeypots",
-            "stars": 10701,
+            "stars": 10705,
             "topics": [
               "awesome",
               "awesome-list",
@@ -488,10 +488,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-11-26T11:28:53Z",
-            "open_issues": 124,
+            "open_issues": 128,
             "owner": "meirwah",
             "repo": "awesome-incident-response",
-            "stars": 9623,
+            "stars": 9630,
             "topics": [
               "awesome",
               "awesome-list",
@@ -518,10 +518,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2025-10-10T09:48:06Z",
-            "open_issues": 22,
+            "open_issues": 23,
             "owner": "hslatman",
             "repo": "awesome-industrial-control-system-security",
-            "stars": 2055,
+            "stars": 2056,
             "topics": [
               "awesome",
               "awesome-list",
@@ -549,7 +549,7 @@
             "open_issues": 23,
             "owner": "onlurking",
             "repo": "awesome-infosec",
-            "stars": 5806,
+            "stars": 5807,
             "topics": [
               "awesome",
               "courses",
@@ -630,7 +630,7 @@
             "open_issues": 25,
             "owner": "rshipp",
             "repo": "awesome-malware-analysis",
-            "stars": 14480,
+            "stars": 14487,
             "topics": [
               "analysis-framework",
               "automated-analysis",
@@ -671,7 +671,7 @@
             "open_issues": 0,
             "owner": "Karneades",
             "repo": "awesome-malware-persistence",
-            "stars": 328,
+            "stars": 329,
             "topics": [
               "awesome",
               "awesome-list",
@@ -699,7 +699,7 @@
             "language": null,
             "license": null,
             "last_commit": "2026-10-18T02:10:01Z",
-            "open_issues": 14,
+            "open_issues": 16,
             "owner": "lirantal",
             "repo": "awesome-nodejs-security",
             "stars": 3066,
@@ -732,10 +732,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-11-29T22:05:08Z",
-            "open_issues": 2,
+            "open_issues": 5,
             "owner": "jivoi",
             "repo": "awesome-osint",
-            "stars": 31486,
+            "stars": 31546,
             "topics": [
               "awesome-list",
               "osint",
@@ -789,7 +789,7 @@
             "open_issues": 0,
             "owner": "n0kovo",
             "repo": "awesome-password-cracking",
-            "stars": 1173,
+            "stars": 1174,
             "topics": [
               "awesome",
               "awesome-list",
@@ -822,10 +822,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2025-09-03T07:24:40Z",
-            "open_issues": 19,
+            "open_issues": 18,
             "owner": "caesar0301",
             "repo": "awesome-pcaptools",
-            "stars": 3446,
+            "stars": 3447,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -843,10 +843,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-07-25T12:15:45Z",
-            "open_issues": 196,
+            "open_issues": 197,
             "owner": "enaqx",
             "repo": "awesome-pentest",
-            "stars": 27887,
+            "stars": 27897,
             "topics": [
               "awesome",
               "awesome-list"
@@ -867,10 +867,10 @@
             "language": null,
             "license": "WTFPL",
             "last_commit": "2026-10-30T20:46:41Z",
-            "open_issues": 95,
+            "open_issues": 96,
             "owner": "ziadoz",
             "repo": "awesome-php",
-            "stars": 32821,
+            "stars": 32820,
             "topics": [
               "awesome",
               "awesome-lists",
@@ -899,7 +899,7 @@
             "open_issues": 44,
             "owner": "Joe-B-Security",
             "repo": "awesome-prompt-injection",
-            "stars": 744,
+            "stars": 745,
             "topics": [
               "awesome",
               "awesome-list"
@@ -923,7 +923,7 @@
             "open_issues": 1,
             "owner": "EnableSecurity",
             "repo": "awesome-rtc-hacking",
-            "stars": 566,
+            "stars": 567,
             "topics": [
               "awesome",
               "awesome-list",
@@ -955,10 +955,10 @@
             "language": null,
             "license": "GPL-3.0",
             "last_commit": "2026-05-07T23:44:01Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "infosecn1nja",
             "repo": "Red-Teaming-Toolkit",
-            "stars": 10921,
+            "stars": 10924,
             "topics": [
               "hacking",
               "infosec",
@@ -984,7 +984,7 @@
             "open_issues": 3,
             "owner": "Kim-Hammar",
             "repo": "awesome-rl-for-cybersecurity",
-            "stars": 1116,
+            "stars": 1117,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -1026,7 +1026,7 @@
             "open_issues": 2,
             "owner": "PaulSec",
             "repo": "awesome-sec-talks",
-            "stars": 4250,
+            "stars": 4253,
             "topics": [
               "conferences",
               "hacking",
@@ -1048,11 +1048,11 @@
             "id": 3482588,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-12-01T10:15:31Z",
+            "last_commit": "2026-12-02T11:14:32Z",
             "open_issues": 13,
             "owner": "danielmiessler",
             "repo": "SecLists",
-            "stars": 75066,
+            "stars": 75098,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -1070,10 +1070,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-01-11T02:00:26Z",
-            "open_issues": 440,
+            "open_issues": 442,
             "owner": "sbilly",
             "repo": "awesome-security",
-            "stars": 15192,
+            "stars": 15194,
             "topics": [
               "awesome-list",
               "security"
@@ -1097,7 +1097,7 @@
             "open_issues": 14,
             "owner": "giuliacassara",
             "repo": "awesome-social-engineering",
-            "stars": 4353,
+            "stars": 4359,
             "topics": [
               "awesome-list",
               "infosec",
@@ -1121,7 +1121,7 @@
             "language": "Rust",
             "license": "MIT",
             "last_commit": "2026-11-30T11:16:37Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "analysis-tools-dev",
             "repo": "static-analysis",
             "stars": 14937,
@@ -1152,10 +1152,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2026-11-17T16:57:37Z",
-            "open_issues": 7,
+            "open_issues": 10,
             "owner": "The-Art-of-Hacking",
             "repo": "h4cker",
-            "stars": 30453,
+            "stars": 30473,
             "topics": [
               "ai",
               "ai-security",
@@ -1194,10 +1194,10 @@
             "language": null,
             "license": "Apache-2.0",
             "last_commit": "2026-10-30T13:48:16Z",
-            "open_issues": 181,
+            "open_issues": 184,
             "owner": "hslatman",
             "repo": "awesome-threat-intelligence",
-            "stars": 10912,
+            "stars": 10918,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1223,7 +1223,7 @@
             "open_issues": 8,
             "owner": "jaredthecoder",
             "repo": "awesome-vehicle-security",
-            "stars": 4804,
+            "stars": 4808,
             "topics": [
               "automotive",
               "awesome",
@@ -1257,7 +1257,7 @@
             "open_issues": 31,
             "owner": "infoslack",
             "repo": "awesome-web-hacking",
-            "stars": 7375,
+            "stars": 7377,
             "topics": [
               "appsec",
               "hacking",
@@ -1352,10 +1352,10 @@
             "language": null,
             "license": null,
             "last_commit": "2026-03-08T18:32:29Z",
-            "open_issues": 28,
+            "open_issues": 29,
             "owner": "DeepSpaceHarbor",
             "repo": "Awesome-AI-Security",
-            "stars": 1710,
+            "stars": 1712,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -1372,11 +1372,11 @@
             "id": 470281516,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-12-01T02:14:14Z",
-            "open_issues": 14,
+            "last_commit": "2026-12-02T11:59:04Z",
+            "open_issues": 15,
             "owner": "jacobdjwilson",
             "repo": "awesome-annual-security-reports",
-            "stars": 1253,
+            "stars": 1252,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1405,7 +1405,7 @@
             "open_issues": 2,
             "owner": "shieldfy",
             "repo": "API-Security-Checklist",
-            "stars": 23375,
+            "stars": 23379,
             "topics": [
               "api",
               "jwt",
@@ -1431,7 +1431,7 @@
             "open_issues": 3,
             "owner": "kbandla",
             "repo": "APTnotes",
-            "stars": 3674,
+            "stars": 3675,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -1499,10 +1499,10 @@
             "language": null,
             "license": "NOASSERTION",
             "last_commit": "2026-07-15T08:39:47Z",
-            "open_issues": 91,
+            "open_issues": 93,
             "owner": "sobolevn",
             "repo": "awesome-cryptography",
-            "stars": 7225,
+            "stars": 7227,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1526,11 +1526,11 @@
             "id": 454015416,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:23:58Z",
+            "last_commit": "2026-12-02T15:20:57Z",
             "open_issues": 21,
             "owner": "trickest",
             "repo": "cve",
-            "stars": 8263,
+            "stars": 8268,
             "topics": [
               "cve",
               "cve-poc",
@@ -1569,7 +1569,7 @@
             "open_issues": 42,
             "owner": "clong",
             "repo": "DetectionLab",
-            "stars": 5081,
+            "stars": 5082,
             "topics": [
               "ansible",
               "detection",
@@ -1605,7 +1605,7 @@
             "open_issues": 0,
             "owner": "packing-box",
             "repo": "awesome-executable-packing",
-            "stars": 1648,
+            "stars": 1649,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1638,10 +1638,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-24T08:15:08Z",
-            "open_issues": 17,
+            "open_issues": 19,
             "owner": "cugu",
             "repo": "awesome-forensics",
-            "stars": 5272,
+            "stars": 5274,
             "topics": [
               "computer-forensics",
               "dfir",
@@ -1665,11 +1665,11 @@
             "id": 13491895,
             "language": "Python",
             "license": "CC-BY-4.0",
-            "last_commit": "2026-11-30T19:27:03Z",
-            "open_issues": 144,
+            "last_commit": "2026-12-02T17:03:23Z",
+            "open_issues": 147,
             "owner": "EbookFoundation",
             "repo": "free-programming-books",
-            "stars": 402808,
+            "stars": 403051,
             "topics": [
               "books",
               "education",
@@ -1759,7 +1759,7 @@
             "open_issues": 6,
             "owner": "rmusser01",
             "repo": "Infosec_Reference",
-            "stars": 6048,
+            "stars": 6049,
             "topics": [
               "blueteam",
               "forensics",
@@ -1800,7 +1800,7 @@
             "open_issues": 14,
             "owner": "sroberts",
             "repo": "awesome-iocs",
-            "stars": 1038,
+            "stars": 1039,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1838,7 +1838,7 @@
             "open_issues": 1,
             "owner": "xairy",
             "repo": "linux-kernel-exploitation",
-            "stars": 6702,
+            "stars": 6703,
             "topics": [
               "exploit",
               "kernel-exploitation",
@@ -1865,7 +1865,7 @@
             "open_issues": 31,
             "owner": "jivoi",
             "repo": "awesome-ml-for-cybersecurity",
-            "stars": 9595,
+            "stars": 9599,
             "topics": [
               "awesome-list",
               "cyber-security",
@@ -1891,7 +1891,7 @@
             "open_issues": 4,
             "owner": "foospidy",
             "repo": "payloads",
-            "stars": 4012,
+            "stars": 4013,
             "topics": [
               "appsec",
               "cybersecurity",
@@ -1923,7 +1923,7 @@
             "open_issues": 41,
             "owner": "swisskyrepo",
             "repo": "PayloadsAllTheThings",
-            "stars": 83106,
+            "stars": 83150,
             "topics": [
               "bounty",
               "bugbounty",
@@ -1987,7 +1987,7 @@
             "open_issues": 21,
             "owner": "berzerk0",
             "repo": "Probable-Wordlists",
-            "stars": 9396,
+            "stars": 9397,
             "topics": [
               "dictionary",
               "dictionary-attack",
@@ -2015,7 +2015,7 @@
             "open_issues": 1,
             "owner": "DavidProbinsky",
             "repo": "RedTeam-Physical-Tools",
-            "stars": 633,
+            "stars": 634,
             "topics": [
               "edc",
               "ethicalhacking",
@@ -2047,7 +2047,7 @@
             "open_issues": 1,
             "owner": "onethawt",
             "repo": "reverseengineering-reading-list",
-            "stars": 2766,
+            "stars": 2767,
             "topics": []
           },
           "first_seen": "2026-08-28T06:04:21.882Z"
@@ -2098,11 +2098,11 @@
             "id": 162723104,
             "language": "JavaScript",
             "license": "CC-BY-SA-4.0",
-            "last_commit": "2026-11-30T18:15:14Z",
-            "open_issues": 34,
+            "last_commit": "2026-12-01T15:08:46Z",
+            "open_issues": 37,
             "owner": "OWASP",
             "repo": "CheatSheetSeries",
-            "stars": 34270,
+            "stars": 34293,
             "topics": [
               "application-security",
               "appsec",
@@ -2131,7 +2131,7 @@
             "open_issues": 197,
             "owner": "alebcay",
             "repo": "awesome-shell",
-            "stars": 38050,
+            "stars": 38058,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2190,7 +2190,7 @@
             "open_issues": 6,
             "owner": "OTRF",
             "repo": "ThreatHunter-Playbook",
-            "stars": 4735,
+            "stars": 4736,
             "topics": [
               "dfir",
               "hunter",
@@ -2248,7 +2248,7 @@
             "open_issues": 58,
             "owner": "vulhub",
             "repo": "vulhub",
-            "stars": 21546,
+            "stars": 21552,
             "topics": [
               "docker",
               "docker-compose",
@@ -2272,10 +2272,10 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-02T14:05:42Z",
-            "open_issues": 33,
+            "open_issues": 34,
             "owner": "qazbnm456",
             "repo": "awesome-web-security",
-            "stars": 14121,
+            "stars": 14123,
             "topics": [
               "awesome",
               "awesome-list",
@@ -2293,7 +2293,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T10:42:56.536Z",
+    "last_updated": "2026-12-02T17:22:11.694Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of various awesome lists for hackers, pentesters and security researchers. With repository stars⭐ and forks🍴",
